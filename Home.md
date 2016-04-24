@@ -37,7 +37,7 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 * Enter your Docker Hub username and password.
 ![cf getting started 24](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-24.png)
 * Click on `SERVICES` on the left, in the sidebar navigation.
-* Click on the ![settings.sprocket](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/gear.png) for your new Service.
+* Click on the ![settings.sprocket](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/gear.png) for your new service.
 ![cf getting started 8](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-8.png)
 * Make sure `IMAGE NAME` matches your docker hub username and repo path (e.g. docker_hub_user/repo)
 ![cf getting started 21](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-21.png)
@@ -128,5 +128,59 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 * Click `ADD SERVICE`.
 ![cf getting started 26](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-26.png)
 * Choose your existing or forked Repository from previous step, as well as your Branch, and then click `NEXT`.
+![cf getting started 27](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-27.png)
+* Choose the Dockerfile from the Repository under `YES, IN MY REPO`.
+* Click `NEXT`.
+![cf getting started 28](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-28.png)
+* Review the results and click `Close & Build`.
+![cf getting started 29](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-29.png)
+![cf getting started 30](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-30.png)
+* Click on `SERVICES` on the left, in the sidebar navigation.
+* Click on the ![settings.sprocket](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/gear.png) for your new service.
+![cf getting started 31](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-31.png)
+* Make sure `IMAGE NAME` matches your docker hub username and repo path (e.g. docker_hub_user/repo)
+![cf getting started 32](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-32.png)
+* Click `Push to Docker Registry` and then click [Docker Hub](http://hub.docker.com/).
+* Scroll down and click `SAVE`.
+* Click `COMPOSITIONS` on the left, in the sidebar navigation.
+![cf getting started 33](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-33.png)
+* Click in the text of the composition to edit it.
+* Click the `+` icon to add a service to the composition.
+![cf getting started 34](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-34.png)
+* Select the `cf-demo-micro-worker` service from the `Pre-configured service` option.
+* Click `ADD`.
+![cf getting started 35](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-35.png)
+* Change the ports value to `5000`.
+* Add a `links` line with the value of `mongo` and add `environment` variables.
+
+*Your composition will look like the one below:
+
+**Configuration**:
+
+    cf-welldone-demo_cf-demo-micro-app:
+        image: cf-welldone-demo/cf-demo-micro-app:master
+        ports:
+            - 5000
+        links:
+            - mongo
+        environment:
+            MONGO_URL: mongo/cf-micro-api
+            PORT: 5000
+    mongo:
+        image: mongo
+    cf-welldone-demo_cf-demo-micro-worker:
+        image: cf-welldone-demo/cf-demo-micro-worker:master
+        ports:
+            - 5000
+        links:
+            - mongo
+        environment:
+            MONGO_URL: mongo/cf-micro-api
+            PORT: 5000
+
+![cf getting started 36](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-36.png)
+
+
+
 
 
