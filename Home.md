@@ -114,6 +114,13 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
         image: mongo
 
 ![cf getting started 19](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-19.png)
+* Click `SAVE`.
+* Click the rocket icon to `LAUNCH` your composition.
+![cf getting started 20](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-20.png)
+* Click `+'s` to see the logs and if the launch succeeded.
+* Click `Open App` and see your app running at the URL provided.
+![cf getting started 25](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-25.png)
+
 
 
 
