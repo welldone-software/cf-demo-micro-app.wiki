@@ -68,16 +68,32 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 + *Codefresh will add a basic configuration for `cf-demo-micro-app` to the composition.
 
->    cf-welldone-demo_cf-demo-micro-app:
->        image: cf-welldone-demo/cf-demo-micro-app:master
->        ports:
->            - 3000
 
 
 
+**Markdown**:
 
+    cf-welldone-demo_cf-demo-micro-app:
+        image: cf-welldone-demo/cf-demo-micro-app:master
+        ports:
+            - 3000
 
-As Kanye West said:
+    # My Markdown
+    
+    // Pretend there's no spaces between these backticks... got to show it for this wiki
+    ``` haxe
+    class Main
+    {
+      static function main()
+      {
+        trace ('hello');
+      }
+    }
+    ```
 
->    We're living the future so
->    the present is our past.
+**Haxe:**
+
+```haxe
+Markdown.setFilters(filters.GithubCodeBlocks);
+html = Markdown.convert(text);
+```
