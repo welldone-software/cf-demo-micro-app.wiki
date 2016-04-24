@@ -41,6 +41,7 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 ![cf getting started 21](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-21.png)
 * Click `Push to Docker Registry` and then click [Docker Hub](http://hub.docker.com/).
 * Scroll down and click `SAVE`.
+
 **Great news! Your image will now be pushed to the Docker Hub registry on every successful build.**
 * Click `BUILDS` on the left, in the sidebar navigation.
 ![cf getting started 9](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-9.png)
