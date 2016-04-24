@@ -77,3 +77,7 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 
 
+As Kanye West said:
+
+> We're living the future so
+> the present is our past.
