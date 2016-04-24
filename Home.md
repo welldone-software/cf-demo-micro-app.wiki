@@ -68,10 +68,10 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 + *Codefresh will add a basic configuration for `cf-demo-micro-app` to the composition.
 
-> cf-welldone-demo_cf-demo-micro-app:
->    image: cf-welldone-demo/cf-demo-micro-app:master
->    ports:
->        - 3000
+>    cf-welldone-demo_cf-demo-micro-app:
+>        image: cf-welldone-demo/cf-demo-micro-app:master
+>        ports:
+>            - 3000
 
 
 
@@ -79,5 +79,5 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 As Kanye West said:
 
-> We're living the future so
-> the present is our past.
+>    We're living the future so
+>    the present is our past.
