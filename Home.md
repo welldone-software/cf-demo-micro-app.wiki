@@ -27,3 +27,14 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 ![cf getting started 6](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-6.png)
 * Click on `+'s` to see more information from the logs.
 ![cf getting started 7](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-7.png)
+**+ Congratulations! You’ve got your first service automatic image build set up. Whenever you push to the repository, Codefresh will automatically build your Docker image, as well as notify of any failures in the process.**
+* Click on your avatar in the upper right corner to pull down the menu.
+* Click `ACCOUNT MANAGEMENT` to access your account settings.
+![cf getting started 22](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-22.png)
+* Click `INTEGRATION`.
+![cf getting started 23](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-23.png)
+* Click the `CHECKBOX` next to the `DOCKER ICON`, labeled `Enable in order to activate docker hub integration`.
+* Enter your Docker Hub username and password.
+![cf getting started 24](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-24.png)
+* Click on `SERVICES` on the left, in the sidebar navigation.
+* Click on the ![settings.sprocket](http://codefresh-io.github.io/cf-docs/getting-started/images/settings.sprocket.png) for your new Service.
