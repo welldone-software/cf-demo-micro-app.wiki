@@ -12,9 +12,10 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 ![cf signup](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-signup.png)
 
-
-
-
-
-
-
+## Quickstart Demo Using Node.js
+* [Fork (or clone+push) our sample app repo](https://github.com/welldone-software/cf-demo-micro-app) for the purposes of this demo, or use your own repository.
+* From the Codefresh console, click the `SERVICES` option on the left.
+* Click `ADD SERVICE`.
+![cf getting started 1](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-1.png)
+* Choose your existing or forked Repository from step `1`, as well as your Branch, and then click `NEXT`.
+![cf getting started 2](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-2.png)
