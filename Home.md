@@ -54,4 +54,25 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 * Click the `+` icons to see more information about the container launch.
 
 *You will notice that the container has failed to build, because DemoChat is expecting an instance of MongoDB to be running.
+* Click `COMPOSITIONS` on the left, in the sidebar navigation.
+![cf getting started 12](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-12.png)
+* Click `ADD NEW COMPOSITION`.
+![cf getting started 13](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-13.png)
+* Name the new composition `micro-app` by typing it into the `Name` box.
+![cf getting started 14](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-14.png)
+* Click the `+` icon to add a service to the composition.
+![cf getting started 15](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-15.png)
+* Select the `cf-demo-micro-app` service from the `Pre-configured service` option.
+* Click `ADD`.
+![cf getting started 16](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-16.png)
+
++ *Codefresh will add a basic configuration for `cf-demo-micro-app` to the composition.
+`cf-welldone-demo_cf-demo-micro-app:
+    image: cf-welldone-demo/cf-demo-micro-app:master
+    ports:
+        - 3000`
+
+
+
+
 
