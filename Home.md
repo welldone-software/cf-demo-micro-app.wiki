@@ -37,4 +37,4 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 * Enter your Docker Hub username and password.
 ![cf getting started 24](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-24.png)
 * Click on `SERVICES` on the left, in the sidebar navigation.
-* Click on the ![settings.sprocket](http://codefresh-io.github.io/cf-docs/getting-started/images/settings.sprocket.png) for your new Service.
+* Click on the ![settings.sprocket](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/gear.png) for your new Service.
