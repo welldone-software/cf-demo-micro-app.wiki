@@ -7,3 +7,14 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 ## Setting Up Your Codefresh Account
 * Register with [Codefresh](https://g.codefresh.io/signup) for FREE with your GitHub or Bitbucket account. Codefresh will link your repository information, and you’ll be able to add services from your current codebase.
+
+**Welcome to Codefresh! Please have a look around the platform, and e-mail us with feedback. We appreciate all feature requests, comments, and questions.**
+
+![cf signup](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-signup.png)
+
+
+
+
+
+
+
