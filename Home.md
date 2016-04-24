@@ -68,11 +68,52 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 
 + *Codefresh will add a basic configuration for `cf-demo-micro-app` to the composition.
 
-**Markdown**:
+**Configuration**:
 
     cf-welldone-demo_cf-demo-micro-app:
         image: cf-welldone-demo/cf-demo-micro-app:master
         ports:
             - 3000
 
-* asd asd 
+* Click the `+` icon to add another service to the composition.
+![cf getting started 17](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-17.png)
+* Click `Pre-built image`.
+* Type `mongo` into the field.
+* Click `ADD`.
+![cf getting started 18](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-18.png)
+
++ *Codefresh will add a basic configuration for `mongo` to the composition.
+
+**Configuration**:
+
+    cf-welldone-demo_cf-demo-micro-app:
+        image: cf-welldone-demo/cf-demo-micro-app:master
+        ports:
+            - 3000
+    mongo:
+        image: mongo
+
+* Click in the text of the composition to edit it.
+* Change the `ports` value to `5000`.
+* Add a `links` line with the value of `mongo` and add `environment` variables.
+
+*Your composition will look like the one below:
+
+**Configuration**:
+
+    cf-welldone-demo_cf-demo-micro-app:
+        image: cf-welldone-demo/cf-demo-micro-app:master
+        ports:
+            - 5000
+        links:
+            - mongo
+        environment:
+            MONGO_URL: mongo/cf-micro-api
+            PORT: 5000
+    mongo:
+        image: mongo
+
+![cf getting started 19](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-19.png)
+
+
+
