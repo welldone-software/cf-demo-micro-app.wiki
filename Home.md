@@ -179,8 +179,13 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
             PORT: 5000
 
 ![cf getting started 36](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-36.png)
-
-
-
-
+* Click `SAVE`.
+* Click the rocket icon to `LAUNCH` your composition.
+![cf getting started 37](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-37.png)
+* Click `+'s` to see the logs and if the launch succeeded.
+* Click `Open App` and see your app running at the URL provided.
+![cf getting started 38](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-38.png)
+* Back in the Codefresh admin, click `ENVIRONMENTS`, in the sidebar navigation.
+![cf getting started 39](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-39.png)
+**+ From here, you can see all running Environments, and share the URLs with other stakeholders in your organization.**
 
