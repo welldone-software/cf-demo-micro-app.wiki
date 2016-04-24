@@ -52,5 +52,6 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 * Click on the rocket icon to launch your newly built image in a container.
 ![cf getting started 11](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-11.png)
 * Click the `+` icons to see more information about the container launch.
+
 *You will notice that the container has failed to build, because DemoChat is expecting an instance of MongoDB to be running.
 
