@@ -67,10 +67,11 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 ![cf getting started 16](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-16.png)
 
 + *Codefresh will add a basic configuration for `cf-demo-micro-app` to the composition.
-`cf-welldone-demo_cf-demo-micro-app:
-    image: cf-welldone-demo/cf-demo-micro-app:master
-    ports:
-        - 3000`
+
+> `cf-welldone-demo_cf-demo-micro-app:
+  >  image: cf-welldone-demo/cf-demo-micro-app:master
+   > ports:
+    >    - 3000`
 
 
 
