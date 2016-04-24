@@ -19,3 +19,11 @@ Services can be spun up easily from a Dockerfile in an existing repo, or from a 
 ![cf getting started 1](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-1.png)
 * Choose your existing or forked Repository from step `1`, as well as your Branch, and then click `NEXT`.
 ![cf getting started 2](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-2.png)
+* Choose the Dockerfile from the Repository under `YES, IN MY REPO`.
+* Click `NEXT`.
+![cf getting started 3](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-3.png)
+* Review the results and click `Close & Build`.
+![cf getting started 5](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-5.png)
+![cf getting started 6](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-6.png)
+* Click on `+'s` to see more information from the logs.
+![cf getting started 7](https://github.com/welldone-software/cf-demo-micro-app/blob/master/gettings-started/images/cf-getting-started-7.png)
